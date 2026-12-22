@@ -1,2 +1,69 @@
-# sql-sentinel
-Big Data-powered SQL performance, reliability and governance platform using Apache Spark, Kafka, Airflow, Databricks and AWS.
+# SQL Sentinel
+
+### Big Data-Powered SQL Performance, Reliability and Governance Platform
+
+## Project Overview
+
+SQL Sentinel is an end-to-end Data Engineering project designed to collect, process, monitor and analyze large volumes of SQL execution logs using batch and real-time Big Data technologies.
+
+## Business Problem
+
+Organizations face database performance issues, inefficient SQL queries, incorrect business calculations, unsafe database operations and repeated query failures.
+
+SQL Sentinel aims to provide centralized monitoring, performance analysis, governance and automated data quality validation.
+
+## Proposed Solution
+
+- Batch data ingestion using AWS S3
+- Real-time event ingestion using Apache Kafka
+- Distributed data processing using Apache Spark and PySpark
+- Medallion Architecture using Databricks and Delta Lake
+- Rule-based SQL performance and risk analysis
+- Statistical anomaly detection
+- Automated pipeline orchestration using Apache Airflow
+- Centralized analytics dashboards
+
+## Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Programming | Python, Pandas, NumPy |
+| Database | PostgreSQL, SQL |
+| Big Data | Apache Spark, PySpark |
+| Streaming | Apache Kafka, Spark Structured Streaming |
+| Orchestration | Apache Airflow |
+| Lakehouse | Databricks, Delta Lake, Unity Catalog |
+| Cloud | AWS S3, IAM |
+| SQL Analysis | SQLGlot |
+| DevOps | Docker, Linux, GitHub Actions |
+| Testing | Pytest |
+| Visualization | Databricks SQL |
+
+## Project Architecture
+
+PostgreSQL → Python → AWS S3 / Kafka → Bronze → Silver → Gold → Dashboard
+
+Apache Airflow orchestrates scheduled data pipelines.
+
+## Project Objectives
+
+- Process millions of SQL telemetry records
+- Detect inefficient and unsafe SQL queries
+- Monitor database performance
+- Identify workload anomalies
+- Ensure data quality and reliability
+- Automate batch and streaming workflows
+
+## Project Status
+
+Under Development
+
+## Future Enhancements
+
+- AI-powered SQL optimization
+- Support for additional databases
+- Advanced governance and monitoring
+
+## License
+
+MIT License
