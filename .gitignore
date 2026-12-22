@@ -1,0 +1,31 @@
+# Environment and credentials
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+credentials.json
+
+# Python
+__pycache__/
+.venv/
+venv/
+*.pyc
+
+# Generated datasets
+data/raw/
+data/processed/
+data/generated/
+
+# Pipeline files
+logs/
+checkpoints/
+spark-warehouse/
+metastore_db/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+.ipynb_checkpoints/
