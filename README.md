@@ -67,3 +67,25 @@ Under Development
 ## License
 
 MIT License
+
+
+## Development Progress
+
+- [x] Day 1 - Project Foundation
+- [x] Day 2 - Data Modeling and Dataset Design
+- [ ] Day 3 - Master Dataset Generation
+- [ ] Day 4 - Transaction Dataset Generation
+- [ ] Day 5 - PostgreSQL Implementation
+
+## Data Model
+
+- 21 core datasets
+- 17 foreign key relationships
+- 2.81 million planned business records
+- 5 million planned telemetry events
+
+## Documentation
+
+- [Day 2 Report](docs/reports/day_02_data_modeling.md)
+- [Business ER Diagram](docs/diagrams/business_erd.md)
+- [Telemetry ER Diagram](docs/diagrams/telemetry_erd.md)
