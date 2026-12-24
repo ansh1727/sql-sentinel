@@ -119,3 +119,40 @@ Python, NumPy, Pandas, Faker, Databricks
 
 ### Next Milestone
 Transaction dataset generation.
+
+## Day 5 — MySQL Operational Database
+
+### Overview
+
+Designed and implemented a MySQL operational database for SQL Sentinel to support large-scale SQL workload generation, query performance analysis and governance monitoring.
+
+### Achievements
+
+- Created 10 relational tables using the InnoDB storage engine.
+- Loaded 2,811,520 synthetic business records.
+- Implemented primary keys, foreign keys, unique constraints and check constraints.
+- Performed large-scale CSV ingestion using `LOAD DATA LOCAL INFILE`.
+- Implemented Boolean conversion and generated column handling.
+- Validated financial calculations, transaction lifecycles and referential integrity.
+- Created composite indexes for representative business queries.
+- Compared estimated query execution plans using `EXPLAIN`.
+
+### Database Statistics
+
+| Metric | Value |
+|---|---:|
+| Master records | 61,520 |
+| Transaction records | 2,750,000 |
+| Total records | 2,811,520 |
+| Tables | 10 |
+| Physical columns | 69 |
+| Primary keys | 10 |
+| Foreign keys | 8 |
+
+### Technologies
+
+MySQL, InnoDB, SQL, MySQL Workbench, Databricks, Unity Catalog, Python, Git and GitHub.
+
+### Next Milestone
+
+SQL workload generation, query optimization, execution plan analysis and performance benchmarking.
