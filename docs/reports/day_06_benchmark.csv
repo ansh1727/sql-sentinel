@@ -1,0 +1,4 @@
+query_name,original_duration_ms,optimized_duration_ms,improvement_percent,original_rows,optimized_rows,benchmark_runs,row_count_match
+Date Filter,521.169,522.886,-0.329,279392,279392,5,True
+Distinct,38.112,38.126,-0.037,50000,50000,5,True
+Join vs Exists,123.263,70.369,42.912,49997,49997,5,True
