@@ -1,0 +1,73 @@
+table_name,validation_check,status
+raw_query_logs,Record count,PASS
+raw_query_events,Record count,PASS
+raw_execution_plans,Record count,PASS
+raw_query_catalog,Record count,PASS
+raw_schema_metadata,Record count,PASS
+raw_index_metadata,Record count,PASS
+raw_key_relationships,Record count,PASS
+raw_table_metadata,Record count,PASS
+raw_query_logs,Unique key,PASS
+raw_query_logs,Non-null key,PASS
+raw_query_events,Unique key,PASS
+raw_query_events,Non-null key,PASS
+raw_execution_plans,Unique key,PASS
+raw_execution_plans,Non-null key,PASS
+raw_query_catalog,Unique key,PASS
+raw_query_catalog,Non-null key,PASS
+raw_query_logs,No duplicate rows,PASS
+raw_query_events,No duplicate rows,PASS
+raw_execution_plans,No duplicate rows,PASS
+raw_query_catalog,No duplicate rows,PASS
+raw_schema_metadata,No duplicate rows,PASS
+raw_index_metadata,No duplicate rows,PASS
+raw_key_relationships,No duplicate rows,PASS
+raw_table_metadata,No duplicate rows,PASS
+raw_query_logs,Required: query_id,PASS
+raw_query_logs,Required: event_time,PASS
+raw_query_logs,Required: query_text,PASS
+raw_query_logs,Required: status,PASS
+raw_query_logs,Required: data_source,PASS
+raw_query_events,Required: event_id,PASS
+raw_query_events,Required: query_id,PASS
+raw_query_events,Required: event_time,PASS
+raw_query_events,Required: event_type,PASS
+raw_query_events,Required: data_source,PASS
+raw_execution_plans,Required: execution_plan_id,PASS
+raw_execution_plans,Required: query_id,PASS
+raw_execution_plans,Required: captured_at,PASS
+raw_execution_plans,Required: plan_json,PASS
+raw_query_catalog,Required: query_template_id,PASS
+raw_query_catalog,Required: query_name,PASS
+raw_query_catalog,Required: query_template,PASS
+raw_query_events,Valid query relationship,PASS
+raw_query_events,Two events per query,PASS
+raw_query_events,Started event,PASS
+raw_query_events,Terminal event,PASS
+raw_query_logs,Source distribution,PASS
+raw_query_events,Source distribution,PASS
+raw_query_events,Matching source labels,PASS
+raw_query_logs,Ingestion metadata,PASS
+raw_query_events,Ingestion metadata,PASS
+raw_execution_plans,Ingestion metadata,PASS
+raw_query_catalog,Ingestion metadata,PASS
+raw_schema_metadata,Ingestion metadata,PASS
+raw_index_metadata,Ingestion metadata,PASS
+raw_key_relationships,Ingestion metadata,PASS
+raw_table_metadata,Ingestion metadata,PASS
+raw_query_logs,Source filenames,PASS
+raw_query_events,Source filenames,PASS
+raw_execution_plans,Source filenames,PASS
+raw_query_catalog,Source filenames,PASS
+raw_schema_metadata,Source filenames,PASS
+raw_index_metadata,Source filenames,PASS
+raw_key_relationships,Source filenames,PASS
+raw_table_metadata,Source filenames,PASS
+raw_query_logs,Single batch timestamp,PASS
+raw_query_events,Single batch timestamp,PASS
+raw_execution_plans,Single batch timestamp,PASS
+raw_query_catalog,Single batch timestamp,PASS
+raw_schema_metadata,Single batch timestamp,PASS
+raw_index_metadata,Single batch timestamp,PASS
+raw_key_relationships,Single batch timestamp,PASS
+raw_table_metadata,Single batch timestamp,PASS
