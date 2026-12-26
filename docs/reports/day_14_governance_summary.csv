@@ -1,0 +1,10 @@
+query_date,database_name,data_source,severity,total_queries,avg_risk,max_risk,risky_queries
+2026-01-01,sql_sentinel,Synthetic,Safe,8410,0.0,0,0
+2026-12-25,sql_sentinel,Measured,Medium,1,40.0,40,1
+2026-01-02,sql_sentinel,Synthetic,High,82,50.0,50,82
+2026-01-01,sql_sentinel,Synthetic,Medium,796,40.0,40,796
+2026-01-02,sql_sentinel,Synthetic,Safe,845,0.0,0,0
+2026-01-01,sql_sentinel,Synthetic,High,794,50.0,50,794
+2026-01-02,sql_sentinel,Synthetic,Medium,73,40.0,40,73
+2026-12-25,sql_sentinel,Measured,Safe,11,0.0,0,0
+2026-12-25,sql_sentinel,Measured,High,1,50.0,50,1

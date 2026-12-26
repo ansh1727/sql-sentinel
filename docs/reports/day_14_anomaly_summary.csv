@@ -1,0 +1,4 @@
+query_date,database_name,data_source,total_queries,evaluated_queries,anomaly_count,critical_anomalies,anomaly_rate
+2026-01-01,sql_sentinel,Synthetic,10000,9482,261,162,2.75
+2026-01-02,sql_sentinel,Synthetic,1000,1000,31,22,3.1
+2026-12-25,sql_sentinel,Measured,13,0,0,0,

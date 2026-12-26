@@ -1,0 +1,4 @@
+query_date,database_name,data_source,total_queries,avg_ms,p95_ms,max_ms,slow_queries,failed_queries,successful_queries,cancelled_queries,slow_rate,failure_rate,success_rate,cancellation_rate,risky_queries,critical_queries,evaluated_queries,anomaly_count,risk_rate,anomaly_rate,reliability_score,performance_score,governance_score,anomaly_score,health_score,health_coverage,health_status
+2026-01-01,sql_sentinel,Synthetic,10000,384.82,690.17,14996.249,297,518,9482,0,2.97,5.18,94.82,0.0,1590,0,9482,261.0,15.9,2.75,94.82,97.03,84.1,97.25,93.58,100.0,Healthy
+2026-01-02,sql_sentinel,Synthetic,1000,451.32,732.53,14673.416,36,0,1000,0,3.6,0.0,100.0,0.0,155,0,1000,31.0,15.5,3.1,100.0,96.4,84.5,96.9,95.51,100.0,Healthy
+2026-12-25,sql_sentinel,Measured,13,74.8,425.14,425.142,0,0,13,0,0.0,0.0,100.0,0.0,2,0,0,,15.38,,100.0,100.0,84.62,,96.58,90.0,Healthy

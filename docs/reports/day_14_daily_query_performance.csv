@@ -1,0 +1,4 @@
+query_date,database_name,data_source,total_queries,avg_ms,p95_ms,max_ms,slow_queries,failed_queries,successful_queries,cancelled_queries,slow_rate,failure_rate,success_rate,cancellation_rate
+2026-01-01,sql_sentinel,Synthetic,10000,384.82,690.17,14996.249,297,518,9482,0,2.97,5.18,94.82,0.0
+2026-01-02,sql_sentinel,Synthetic,1000,451.32,732.53,14673.416,36,0,1000,0,3.6,0.0,100.0,0.0
+2026-12-25,sql_sentinel,Measured,13,74.8,425.14,425.142,0,0,13,0,0.0,0.0,100.0,0.0
