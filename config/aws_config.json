@@ -1,0 +1,5 @@
+{
+    "profile": "sql-sentinel",
+    "region": "ap-south-1",
+    "bucket": "sql-sentinel-ansh-data"
+}

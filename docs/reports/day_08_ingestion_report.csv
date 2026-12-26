@@ -1,0 +1,11 @@
+object_key,local_size_bytes,s3_size_bytes,size_match,checksum_match,status
+raw/query_logs/query_logs.csv,3770,3770,True,True,PASS
+raw/query_logs/synthetic_query_logs.csv,2727296,2727296,True,True,PASS
+raw/query_events/query_events.jsonl,9289,9289,True,True,PASS
+raw/query_events/synthetic_query_events.jsonl,7102651,7102651,True,True,PASS
+raw/execution_plans/execution_plans.jsonl,14914,14914,True,True,PASS
+metadata/query_catalog.csv,2346,2346,True,True,PASS
+metadata/schema_metadata.csv,8337,8337,True,True,PASS
+metadata/index_metadata.csv,3125,3125,True,True,PASS
+metadata/key_relationships.csv,945,945,True,True,PASS
+metadata/table_metadata.csv,229,229,True,True,PASS
