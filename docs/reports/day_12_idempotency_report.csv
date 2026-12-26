@@ -1,0 +1,6 @@
+table_name,before_count,after_count,status
+sql_sentinel.bronze.raw_query_logs,11013,11013,PASS
+sql_sentinel.bronze.raw_query_events,22026,22026,PASS
+sql_sentinel.silver.clean_query_logs,11013,11013,PASS
+sql_sentinel.silver.clean_query_events,22026,22026,PASS
+sql_sentinel.silver.quarantined_records,1,1,PASS

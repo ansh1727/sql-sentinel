@@ -1,0 +1,2 @@
+batch_id,pipeline_name,processed_records,clean_records,bronze_inserted,silver_inserted,rejected_records,quality_score,execution_status,audited_at
+batch_001,incremental_telemetry,3000,3000,3000,3000,0,100.0,SUCCESS,2026-12-26 21:56:05.925267
