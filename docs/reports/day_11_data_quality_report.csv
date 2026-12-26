@@ -1,0 +1,4 @@
+dataset,total_records,clean_records,rejected_records,duplicates_removed,quality_score,reconciled
+logs,10013,10013,0,0,100.0,True
+events,20026,20026,0,0,100.0,True
+plans,13,13,0,0,100.0,True
