@@ -1,0 +1,7 @@
+data_source,severity,total_queries,avg_risk
+Synthetic,Safe,9255,0.0
+Synthetic,Medium,869,40.0
+Synthetic,High,876,50.0
+Measured,Safe,11,0.0
+Measured,High,1,50.0
+Measured,Medium,1,40.0

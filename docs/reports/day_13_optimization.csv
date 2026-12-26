@@ -1,0 +1,3 @@
+rule_id,recommendation,optimization_status,count
+OPT001,Select required columns,Pending Validation,5
+OPT002,Replace YEAR() with date range,Validated - Review Performance,1

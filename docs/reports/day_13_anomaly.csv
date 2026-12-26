@@ -1,0 +1,6 @@
+data_source,anomaly_status,count
+Synthetic,Normal,10190
+Synthetic,Critical Anomaly,184
+Synthetic,Not Evaluated,518
+Synthetic,Anomaly,108
+Measured,Insufficient Data,13

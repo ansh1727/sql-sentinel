@@ -1,0 +1,20 @@
+table_name,test_name,passed,status
+parsed_queries,Primary Key,True,PASS
+query_performance,Primary Key,True,PASS
+query_risks,Primary Key,True,PASS
+query_anomalies,Primary Key,True,PASS
+optimization_results,Primary Key,True,PASS
+validation_results,Primary Key,True,PASS
+query_performance,Foreign Key,True,PASS
+query_risks,Foreign Key,True,PASS
+query_anomalies,Foreign Key,True,PASS
+optimization_results,Foreign Key,True,PASS
+validation_results,Foreign Key,True,PASS
+query_performance,Telemetry Coverage,True,PASS
+query_risks,Telemetry Coverage,True,PASS
+query_anomalies,Telemetry Coverage,True,PASS
+parsed_queries,Template Coverage,True,PASS
+query_performance,Valid Duration,True,PASS
+query_risks,Valid Risk Score,True,PASS
+query_anomalies,Valid Z-score,True,PASS
+validation_results,Result Equivalence,True,PASS

@@ -1,0 +1,5 @@
+test_year,original_row_count,optimized_row_count,original_duration_ms,optimized_duration_ms,improvement_percent,validation_status
+2022,659,659,187.959,198.843,-5.79,PASS
+2023,3279,3279,186.981,197.468,-5.61,PASS
+2024,16502,16502,190.404,202.032,-6.11,PASS
+2025,279392,279392,908.199,898.929,1.02,PASS

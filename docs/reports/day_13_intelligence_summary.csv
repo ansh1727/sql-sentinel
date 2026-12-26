@@ -1,0 +1,7 @@
+table_name,records,columns
+parsed_queries,13,16
+query_performance,11013,35
+query_risks,11013,10
+query_anomalies,11013,12
+optimization_results,6,9
+validation_results,4,14
