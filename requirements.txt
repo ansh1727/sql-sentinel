@@ -4,3 +4,4 @@ faker
 mysql-connector-python
 python-dotenv
 pandasconfluent-kafka==2.16.2
+pyspark==4.0.0
