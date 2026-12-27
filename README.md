@@ -1,158 +1,322 @@
-# SQL Sentinel
+# 🛡️ SQL Sentinel
 
 ### Big Data-Powered SQL Performance, Reliability and Governance Platform
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?logo=databricks&logoColor=white)
+![Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?logo=apachespark&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?logo=apachekafka&logoColor=white)
+![Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?logo=apacheairflow&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS_S3-569A31)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+![CI](https://github.com/ansh1727/sql-sentinel/actions/workflows/ci.yml/badge.svg)
+
 ## Project Overview
 
-SQL Sentinel is an end-to-end Data Engineering project designed to collect, process, monitor and analyze large volumes of SQL execution logs using batch and real-time Big Data technologies.
+SQL Sentinel is a data engineering platform designed to monitor SQL workloads, identify performance anomalies, detect governance risks and provide query optimization recommendations.
+
+The platform combines batch processing, real-time event processing, cloud storage, Lakehouse architecture and automated testing.
 
 ## Business Problem
 
-Organizations face database performance issues, inefficient SQL queries, incorrect business calculations, unsafe database operations and repeated query failures.
+Organizations execute large volumes of SQL queries across their databases. Inefficient queries, unexpected failures and unsafe database operations can negatively impact application performance, operational reliability and infrastructure costs.
 
-SQL Sentinel aims to provide centralized monitoring, performance analysis, governance and automated data quality validation.
+SQL Sentinel addresses these challenges through centralized SQL telemetry collection, processing and analytics.
 
-## Proposed Solution
+## Key Features
 
-- Batch data ingestion using AWS S3
-- Real-time event ingestion using Apache Kafka
-- Distributed data processing using Apache Spark and PySpark
-- Medallion Architecture using Databricks and Delta Lake
-- Rule-based SQL performance and risk analysis
-- Statistical anomaly detection
-- Automated pipeline orchestration using Apache Airflow
-- Centralized analytics dashboards
+- SQL workload monitoring.
+- Query execution plan collection.
+- Hybrid batch and streaming pipelines.
+- Statistical anomaly detection.
+- AST-based SQL governance analysis.
+- Rule-based query optimization.
+- Incremental Delta Lake processing.
+- Streaming event deduplication.
+- Automated batch orchestration.
+- Interactive six-module analytics dashboard.
+- Automated testing and continuous integration.
+
+## System Architecture
+
+```mermaid
+flowchart TD
+    A[MySQL] --> B[Python Telemetry Engine]
+
+    B --> C[Airflow Batch Workflow]
+    C --> D[Data Validation]
+    D --> E[AWS S3]
+    E -->|Manual Transfer| F[Databricks Bronze]
+    F --> G[Silver Data Quality]
+    G --> H[SQL Intelligence Engine]
+    H --> I[Gold Analytics]
+
+    B --> J[Kafka]
+    J --> K[Spark Structured Streaming]
+    K --> L[Validation and Deduplication]
+    L --> M[Hadoop HDFS]
+    M --> N[Streaming Benchmarks]
+
+    I -->|CSV Snapshots| O[Streamlit Dashboard]
+    N -->|Benchmark CSV| O
+
+    P[GitHub Actions] --> Q[Pytest]
+    Q -.-> O
+```
 
 ## Technology Stack
 
 | Category | Technologies |
 |---|---|
-| Programming | Python, Pandas, NumPy |
-| Database | PostgreSQL, SQL |
-| Big Data | Apache Spark, PySpark |
+| Programming | Python, SQL |
+| Data Generation | Faker, NumPy, Pandas |
+| Database | MySQL |
+| Cloud | AWS S3, IAM |
+| Big Data | Apache Spark, PySpark, Hadoop HDFS |
+| Lakehouse | Databricks, Delta Lake, Unity Catalog |
 | Streaming | Apache Kafka, Spark Structured Streaming |
 | Orchestration | Apache Airflow |
-| Lakehouse | Databricks, Delta Lake, Unity Catalog |
-| Cloud | AWS S3, IAM |
-| SQL Analysis | SQLGlot |
-| DevOps | Docker, Linux, GitHub Actions |
+| SQL Intelligence | SQLGlot, Z-score, rule-based analysis |
+| Visualization | Streamlit, Plotly |
+| Infrastructure | Docker |
 | Testing | Pytest |
-| Visualization | Databricks SQL |
+| DevOps | Git, GitHub, GitHub Actions |
 
-## Project Architecture
+## Project Results
 
-PostgreSQL → Python → AWS S3 / Kafka → Bronze → Silver → Gold → Dashboard
+| Metric | Result |
+|---|---:|
+| Business database records | 2,811,520 |
+| Relational database tables | 10 |
+| Validated batch telemetry records | 30,052 |
+| Gold-layer query records | 11,013 |
+| Measured query records | 13 |
+| Synthetic query records | 11,000 |
+| Slow queries | 333 |
+| Detected anomalies | 292 |
+| Evaluated queries | 10,482 |
+| Anomaly detection rate | 2.79% |
+| Successful Airflow tasks | 4/4 |
+| Automated tests passed | 8/8 |
+| Dashboard modules | 6 |
 
-Apache Airflow orchestrates scheduled data pipelines.
+## Performance Benchmarking
 
-## Project Objectives
+| Experiment | Baseline | Optimized | Observed Reduction |
+|---|---:|---:|---:|
+| Streaming latency | 21.132 s | 5.44 s | 74.26% |
+| Spark filtering | 0.5497 s | 0.3877 s | 29.47% |
 
-- Process millions of SQL telemetry records
-- Detect inefficient and unsafe SQL queries
-- Monitor database performance
-- Identify workload anomalies
-- Ensure data quality and reliability
-- Automate batch and streaming workflows
+These results represent preliminary experiments conducted under specific configurations. Streaming experiments used five queries per configuration and do not establish production-scale performance.
 
-## Project Status
-
-Under Development
-
-## Future Enhancements
-
-- AI-powered SQL optimization
-- Support for additional databases
-- Advanced governance and monitoring
-
-## License
-
-MIT License
-
-
-## Development Progress
-
-- [x] Day 1 - Project Foundation
-- [x] Day 2 - Data Modeling and Dataset Design
-- [ ] Day 3 - Master Dataset Generation
-- [ ] Day 4 - Transaction Dataset Generation
-- [ ] Day 5 - PostgreSQL Implementation
-
-## Data Model
-
-- 21 core datasets
-- 17 foreign key relationships
-- 2.81 million planned business records
-- 5 million planned telemetry events
-
-## Documentation
-
-- [Day 2 Report](docs/reports/day_02_data_modeling.md)
-- [Business ER Diagram](docs/diagrams/business_erd.md)
-- [Telemetry ER Diagram](docs/diagrams/telemetry_erd.md)
-
-
-## Day 3 - Master Data Generation
-
-Completed synthetic master data generation
-and automated data quality validation.
-
-### Datasets
-- Customers: 50,000
-- Suppliers: 500
-- Departments: 20
-- Products: 10,000
-- Employees: 1,000
-
-Total Records: 61,520
-
-### Features Implemented
-- Configuration-driven data generation
-- Reproducible random seeds
-- Primary and foreign key validation
-- Financial rule validation
-- Cross-table date consistency
-- Consolidated data quality reporting
-- Databricks Unity Catalog storage
-
-### Technologies
-Python, NumPy, Pandas, Faker, Databricks
-
-### Next Milestone
-Transaction dataset generation.
-
-## Day 5 — MySQL Operational Database
+## Dashboard
 
 ### Overview
 
-Designed and implemented a MySQL operational database for SQL Sentinel to support large-scale SQL workload generation, query performance analysis and governance monitoring.
+![Overview](docs/screenshots/overview.png)
 
-### Achievements
+### SQL Performance
 
-- Created 10 relational tables using the InnoDB storage engine.
-- Loaded 2,811,520 synthetic business records.
-- Implemented primary keys, foreign keys, unique constraints and check constraints.
-- Performed large-scale CSV ingestion using `LOAD DATA LOCAL INFILE`.
-- Implemented Boolean conversion and generated column handling.
-- Validated financial calculations, transaction lifecycles and referential integrity.
-- Created composite indexes for representative business queries.
-- Compared estimated query execution plans using `EXPLAIN`.
+![Performance](docs/screenshots/performance.png)
 
-### Database Statistics
+### Governance
 
-| Metric | Value |
-|---|---:|
-| Master records | 61,520 |
-| Transaction records | 2,750,000 |
-| Total records | 2,811,520 |
-| Tables | 10 |
-| Physical columns | 69 |
-| Primary keys | 10 |
-| Foreign keys | 8 |
+![Governance](docs/screenshots/governance.png)
 
-### Technologies
+### Anomaly Detection
 
-MySQL, InnoDB, SQL, MySQL Workbench, Databricks, Unity Catalog, Python, Git and GitHub.
+![Anomalies](docs/screenshots/anomalies.png)
 
-### Next Milestone
+### SQL Optimization
 
-SQL workload generation, query optimization, execution plan analysis and performance benchmarking.
+![Optimization](docs/screenshots/optimization.png)
+
+### Pipeline Monitoring
+
+![Pipeline](docs/screenshots/pipeline.png)
+
+## Data Engineering Architecture
+
+### Bronze Layer
+
+Raw SQL query logs, query events, execution plans and database metadata.
+
+### Silver Layer
+
+Data cleaning, schema validation, deduplication, incremental processing, SQL parsing, governance analysis and anomaly detection.
+
+### Gold Layer
+
+Business KPIs, workload summaries, database health metrics, optimization reports and pipeline monitoring.
+
+## SQL Intelligence Engine
+
+### Statistical Anomaly Detection
+
+Uses Z-score analysis to identify unusually slow query executions within comparable workload groups.
+
+### SQL Governance
+
+Uses Abstract Syntax Tree parsing to identify potentially unsafe SQL operations and sensitive column access.
+
+### Query Optimization
+
+Generates rule-based optimization recommendations and validates supported query rewrites using result equivalence checks.
+
+## Apache Airflow Pipeline
+
+```text
+collect_telemetry
+        |
+validate_telemetry
+        |
+upload_to_s3
+        |
+validate_s3
+```
+
+- Daily schedule.
+- Automatic retries.
+- Task dependency management.
+- Data validation before ingestion.
+- S3 file integrity verification.
+
+![Airflow](docs/screenshots/airflow.png)
+
+## Repository Structure
+
+```text
+sql-sentinel/
+├── airflow/
+├── aws/
+├── config/
+├── dashboard/
+├── data/
+├── docker/
+├── docs/
+│   ├── architecture/
+│   ├── diagrams/
+│   ├── reports/
+│   └── screenshots/
+├── kafka/
+├── notebooks/
+│   ├── foundation/
+│   ├── bronze/
+│   ├── silver/
+│   └── gold/
+├── sql/
+├── src/
+│   ├── generation/
+│   ├── ingestion/
+│   ├── processing/
+│   ├── streaming/
+│   ├── validation/
+│   └── analysis/
+├── tests/
+├── .github/workflows/
+├── .env.example
+├── requirements.txt
+└── README.md
+```
+
+## Getting Started
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/ansh1727/sql-sentinel.git
+cd sql-sentinel
+```
+
+### Create a Virtual Environment
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+### Install Dashboard Dependencies
+
+```bash
+pip install -r dashboard/requirements.txt
+```
+
+### Run the Dashboard
+
+```bash
+python -m streamlit run dashboard/app.py
+```
+
+Open http://localhost:8501.
+
+The dashboard uses exported analytics snapshots and can run without connecting to the complete data infrastructure.
+
+Full pipeline execution requires separate MySQL, AWS, Databricks, Kafka, Spark, Hadoop and Airflow configuration.
+
+## Automated Testing
+
+```bash
+python -m pytest tests/test_dashboard.py -v
+```
+
+GitHub Actions automatically executes dashboard tests on pushes and pull requests to the main branch.
+
+![CI](docs/screenshots/ci.png)
+
+## Research Focus
+
+**Scalable Real-Time SQL Workload Monitoring and Anomaly Detection Using Apache Kafka, Apache Spark and Lakehouse Architecture**
+
+The project explores:
+
+- Hybrid data processing architectures.
+- Streaming latency optimization.
+- Statistical anomaly detection.
+- SQL governance and optimization.
+- Incremental processing and data reliability.
+
+Academic novelty and production-scale performance require further evaluation.
+
+## Documentation
+
+- [System Architecture](docs/architecture/final_architecture.md)
+- [Technology Stack](docs/architecture/technology_stack.md)
+- [Research Methodology](docs/reports/research_methodology.md)
+- [Performance Benchmark Report](docs/reports/final_benchmark_report.md)
+- [Limitations and Future Scope](docs/reports/limitations_future_scope.md)
+- [Airflow Implementation](docs/reports/day_19_airflow.md)
+- [Dashboard and CI](docs/reports/day_20_dashboard_ci.md)
+
+## Current Limitations
+
+- Predominantly synthetic SQL telemetry.
+- MySQL-specific workload generation.
+- Manual S3-to-Databricks transfer.
+- Independent batch and streaming pipelines.
+- Snapshot-based dashboard.
+- Limited experimental benchmark samples.
+- Continuous integration without automatic deployment.
+
+## Future Enhancements
+
+- Automated cloud ingestion.
+- Live SQL monitoring dashboard.
+- Multi-database integration.
+- Machine learning-based anomaly detection.
+- LLM-powered SQL optimization.
+- Production-grade distributed infrastructure.
+- Continuous deployment.
+
+## Author
+
+**Ansh Pathak**
+
+Data Engineering | Big Data | Python | SQL | Cloud Computing
+
+[GitHub Profile](https://github.com/ansh1727)
+
+## License
+
+Refer to the LICENSE file in this repository.
