@@ -1,0 +1,16 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.9.6, pytest-8.4.2, pluggy-1.6.0 -- /Users/anshpathak/Desktop/sql-sentinel/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/anshpathak/Desktop/sql-sentinel
+collecting ... collected 8 items
+
+tests/test_dashboard.py::test_query_count PASSED                         [ 12%]
+tests/test_dashboard.py::test_query_status PASSED                        [ 25%]
+tests/test_dashboard.py::test_duration PASSED                            [ 37%]
+tests/test_dashboard.py::test_anomalies PASSED                           [ 50%]
+tests/test_dashboard.py::test_health_score PASSED                        [ 62%]
+tests/test_dashboard.py::test_data_source PASSED                         [ 75%]
+tests/test_dashboard.py::test_dashboard PASSED                           [ 87%]
+tests/test_dashboard.py::test_dashboard_filter PASSED                    [100%]
+
+============================== 8 passed in 1.37s ===============================

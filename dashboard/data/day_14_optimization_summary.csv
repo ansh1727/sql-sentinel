@@ -1,0 +1,3 @@
+rule_id,optimization_status,recommendations,validation_tests,passed_tests,avg_improvement
+OPT001,Pending Validation,5,,,
+OPT002,Validated - Review Performance,1,4.0,4.0,-4.12

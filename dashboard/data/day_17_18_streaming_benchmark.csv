@@ -1,0 +1,3 @@
+configuration,shuffle_partitions,total_queries,avg_latency_sec,failed_queries,slow_queries
+Before,200,5,21.132,0,0
+After,3,5,5.44,0,0
