@@ -57,3 +57,5 @@ report.to_csv(
     path + "telemetry_validation_report.csv",
     index=False
 )
+if report.empty or not report["status"].eq("Passed").all():
+    raise SystemExit(1)

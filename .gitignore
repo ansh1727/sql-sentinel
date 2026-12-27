@@ -29,3 +29,8 @@ metastore_db/
 .idea/
 .DS_Store
 .ipynb_checkpoints/
+
+# Airflow
+airflow/logs/
+airflow/.env
+airflow/docker-compose.backup.yaml

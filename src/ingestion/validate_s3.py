@@ -97,3 +97,5 @@ success = expected == actual and report["status"].eq("PASS").all()
 
 print("Overall status:", "PASS" if success else "FAIL")
 print("Report saved:", path)
+if not success:
+    raise SystemExit(1)
